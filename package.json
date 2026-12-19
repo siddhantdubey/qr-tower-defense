@@ -1,0 +1,20 @@
+{
+  "name": "qr-tower-defense",
+  "version": "1.0.0",
+  "description": "A tower defense game inside one QR code",
+  "scripts": {
+    "build": "node tools/build.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "jsqr": "^1.4.0",
+    "playwright": "^1.65.0",
+    "pngjs": "^7.0.0",
+    "roadroller": "^2.1.0",
+    "terser": "^5.51.2"
+  },
+  "private": true
+}

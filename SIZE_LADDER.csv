@@ -1,0 +1,21 @@
+milestone,label,src_bytes,min_js_bytes,deflate_bytes,qr_bits_decimal,qr_bits_base45,qr_bits_base64url,v40_bits,fits_v40
+1,"v1 first playable: every feature, verbose code",23947,12425,5920,47746,49061,63376,23648,false
+2,"v3 one pass per entity list (update+draw), generic button bar",18869,8817,4698,37936,38980,50336,23648,false
+3,"v4 kind references on entities, one particle list",18699,8584,4595,37109,38133,49240,23648,false
+4,"v4b canvas/drawImage/audio helpers, no globalAlpha, chord arpeggios",18611,8332,4544,36699,37709,48696,23648,false
+5,"v5 rewrite + first cuts: title, targeting, mute, pips, rocks",17552,7689,4235,34219,35163,45400,23648,false
+6,"v5c projectiles become particles, buffer synth",17330,7287,4051,32742,33645,43440,23648,false
+7,"v5d cut banner, shadows, flowers, retry-same-seed",16594,6890,3845,31089,31945,41240,23648,false
+8,"v5e 3x5 font, castle reuses tower sprite, CSS shake",16322,6747,3780,30566,31406,40544,23648,false
+9,"v5f restart = page reload (last full-feature build)",16253,6679,3751,30332,31170,40240,23648,false
+10,"v6a tap=upgrade/hold=sell, no HP bars/speed/rotating barrels",15214,6161,3473,28102,28876,37272,23648,false
+11,"v6b beep synth, offsetX input",14808,6012,3391,27446,28200,36400,23648,false
+12,"v6c flat speckle grass, one canvas clear, formula waves",14623,5897,3337,27009,27754,35824,23648,false
+13,"v6d font indexed by parseInt(ch,36)",14685,5869,3316,26842,27578,35600,23648,false
+14,"v6e no depth sort, simpler path generator",14534,5786,3270,26472,27199,35104,23648,false
+15,"v6f build flags: sound leaves the QR edition",14623,5314,3011,24392,25065,32344,23648,false
+16,"v6h 3x3-block outlines, NaN-tolerant timers, misc",14730,5259,2987,24202,24867,32088,23648,false
+17,"v6i merged palette, hit/frost tints off",14729,5194,2953,23929,24586,31728,23648,false
+18,"v6j no text shadow, no wave-clear bonus",14591,5160,2936,23792,24443,31544,23648,false
+19,"QR edition 1: decimal, fills v40 (iPhones drop its fragment)",14539,5128,2917,23639,24289,31344,23648,true
+20,"iPhone edition: no high score/seeds/sell, resize fix, URL 4,010 chars",14035,4832,2753,22322,22936,29592,23648,true
